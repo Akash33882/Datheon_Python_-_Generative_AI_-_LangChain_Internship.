@@ -1,0 +1,15 @@
+
+PYTHON PROGRAMMING NOTES
+
+1. Python is a high-level programming language.
+
+2. A list is mutable, meaning its elements can be changed.
+
+3. A tuple is immutable, meaning its elements cannot
+   be changed after creation.
+
+4. A dictionary stores data in key-value pairs.
+
+5. Python functions are defined using the def keyword.
+
+6. Exception handling uses try and except blocks.
